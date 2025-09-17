@@ -1,0 +1,1 @@
+# Run the project and navigate between users and accounts. Note that the whole page reloads.
